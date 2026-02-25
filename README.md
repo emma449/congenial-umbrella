@@ -1,4 +1,4 @@
-Trying to find genes in slow loris that could be implicated in venom production. Compare similarity of these genes to slender loris genes.
+Trying to find genes in slow loris that could be implicated in venom production. Compare similarity of these genes to other strespirrhini genes for the same protein.
 
 The genes chosen coded for BGE secretoglobin protein and secretoglobin in general, C1R. These proteins could be involved in venom production (https://pmc.ncbi.nlm.nih.gov/articles/PMC10536643/)
 
